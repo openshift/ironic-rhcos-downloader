@@ -1,3 +1,3 @@
 module github.com/openshift/ironic-rhcos-downloader
 
-go 1.22.0
+go 1.26.0
